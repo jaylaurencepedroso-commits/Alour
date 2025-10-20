@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alour | be. bloom. belong.</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: #0b132b;
+      color: #f5f5f5;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    section {width: 100%; padding: 100px 20px; text-align: center;}
+    .hero {
+      height: 100vh;
+      background: url('NAVY_FABRIC_PHOTO.png') center/cover fixed;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 2s ease;
+    }
+    .hero img {width: 220px; margin-bottom: 20px;}
+    .hero h2 {font-size: 1.2rem; letter-spacing: 3px; font-weight: 300;}
+    .hero p {margin-top: 10px; font-size: 0.9rem; color: #d1b97e;}
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    .about, .scent, .gallery, .contact {
+      background-color: #0b132b;
+      color: #fff;
+      font-family: 'Open Sans', sans-serif;
+      line-height: 1.8;
+    }
+    .about h1, .scent h1, .gallery h1, .contact h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #d1b97e;
+    }
+    .about p, .scent p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+    .scent {background: #101a3b; background-attachment: fixed;}
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      background: #0e1633;
+    }
+    .gallery img {
+      width: 300px; height: 400px; object-fit: cover;
+      border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      transition: transform 0.4s ease;
+    }
+    .gallery img:hover {transform: scale(1.05);}
+    .contact {background: #0b132b; padding-bottom: 60px;}
+    .contact p {font-size: 1rem; margin-bottom: 15px;}
+    footer {
+      font-size: 0.8rem; color: #ccc; padding: 30px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    a.social {
+      margin: 0 10px; color: #d1b97e; text-decoration: none; transition: 0.3s;
+    }
+    a.social:hover {color: #fff;}
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-content">
+      <img src="https://exciting-amber-vfdn4sahyr.edgeone.app/LOGO.png" alt="Alour Logo">
+      <h2>be. bloom. belong.</h2>
+      <p>EST. 2025</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h1>About Alour</h1>
+    <p>Alour was born from the idea that fragrance is more than scent — it’s emotion, presence, and identity. Each drop embodies elegance, allure, and the quiet power of confidence. Designed for those who carry poise in every breath, Alour is the essence of timeless sophistication.</p>
+  </section>
+
+  <section class="scent">
+    <h1>The Scent</h1>
+    <p>Opening with soft floral notes layered over warm amber and musk, Alour unfolds with a smooth, captivating balance of grace and strength. Its golden tone reflects purity, while its depth lingers like an intimate whisper — a scent that becomes your signature.</p>
+  </section>
+
+  <section class="gallery">
+    <h1>Gallery</h1>
+    <img src="PERFUME_IMAGE_1.png" alt="Alour Perfume Bottle">
+    <img src="PERFUME_IMAGE_2.png" alt="Alour Display">
+  </section>
+
+  <section class="contact">
+    <h1>Connect With Alour</h1>
+    <p>Follow our journey on social media and stay inspired by elegance.</p>
+    <div>
+      <a href="#" class="social">Instagram</a>
+      <a href="#" class="social">Facebook</a>
+      <a href="#" class="social">TikTok</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Alour. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
